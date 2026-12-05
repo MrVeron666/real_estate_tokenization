@@ -1,18 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Real Estate Tokenization</title>
 </head>
 <body>
-  <h1>Real Estate Tokenization Platform</h1>
-  <p>Платформа для токенизации недвижимости на блокчейне Solana.</p>
-  <p>Бэкенд на Flask, смарт-контракты на Anchor.</p>
-  <p>Пример API вызова:</p>
-  <pre>
-    curl -X POST http://127.0.0.1:5000/mint \
-    -H "Content-Type: application/json" \
-    -d '{"name":"Apartment #1","symbol":"APT1","supply":1000}'
-  </pre>
+  <h1>Real Estate Tokenization</h1>
+  <p>Прототип платформы дробного владения недвижимостью на блокчейне Solana: объект делится на доли, доли выпускаются как токены.</p>
+
+  <h2>Статус: ранний прототип</h2>
+  <ul>
+    <li>Смарт-контракт на Anchor (Rust) с инструкцией <code>create_asset</code>: название объекта, число долей, адрес создателя.</li>
+    <li>Веб-страница на Flask с подключением кошелька Phantom.</li>
+    <li>Тесты на Python (solders, pytest).</li>
+  </ul>
+
+  <h2>В планах</h2>
+  <ul>
+    <li>Сборка и деплой контракта в devnet.</li>
+    <li>Выпуск долей как SPL-токенов, покупка и передача долей.</li>
+    <li>Распределение дохода от аренды пропорционально долям.</li>
+  </ul>
+
+  <p><a href="https://github.com/MrVeron666/real_estate_tokenization">Код на GitHub</a></p>
 </body>
 </html>
