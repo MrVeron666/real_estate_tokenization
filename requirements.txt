@@ -1,0 +1,5 @@
+flask
+solana>=0.30
+solders
+pytest
+pytest-asyncio
